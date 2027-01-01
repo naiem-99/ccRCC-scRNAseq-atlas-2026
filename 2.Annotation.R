@@ -61,9 +61,9 @@ DimPlot(integrated, group.by = "Patient")
 
 # ── Cell type annotation ──────────────────────────────────────────────────────
 
-# DefaultAssay(integrated) <- "RNA"
-# markers <- FindAllMarkers(integrated, only.pos = TRUE)
-# DotPlot(integrated, features = c("CA9", "NDUFA4L2", "CD68", "C1QA","PECAM1", "VWF", "CD3D", "CD8A")) + RotatedAxis()
+# Clusters were labelled from FindAllMarkers() results on the RNA assay and a
+# dot plot of canonical markers: CA9, NDUFA4L2, CD68, C1QA, PECAM1, VWF,
+# CD3D, CD8A
 
 cluster_labels <- c(
   "0"  = "Tumor",       "1"  = "Macro",      "2"  = "Tumor",
